@@ -13,8 +13,8 @@ Python language worker |dev|
 Functions Core Tools |v3.x|
 
 ### Functions Version 3 Language Worker End to End (E2E) Tests 
-**Component**|**Tests Status**|
-:-----|:-----|
+**Component**|**Tests Status**|**Core Tools (pre-release version)**|
+:-----|:-----|:-----|
 Node language worker | 
 Java language worker | 
 PowerShell language worker | 

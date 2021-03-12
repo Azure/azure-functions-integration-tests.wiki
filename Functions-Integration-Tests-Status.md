@@ -1,4 +1,6 @@
 ### Functions Version 3 Builds
+[azure-functions-logo]: https://raw.githubusercontent.com/Azure/azure-functions-cli/master/src/Azure.Functions.Cli/npm/assets/azure-functions-logo-color-raster.png
+![azure-functions-logo][]
 
 **Component**|**Branch**|**Build Status**|
 :-----|:-----|:-----|

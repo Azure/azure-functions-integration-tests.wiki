@@ -2,12 +2,17 @@
 
 **Component**|**Branch**|**Build Status**|
 :-----|:-----|:-----|
-Functions Host|dev|
-PowerShell language worker|dev|
-Python language worker|dev|
+Functions Host |dev|
+Node language worker |dev|
+Java language worker |dev|
+PowerShell language worker |dev|
+Python language worker |dev|
+Functions Core Tools |v3.x|
 
 ### Functions Version 3 Language Worker End to End (E2E) Tests 
-**Component**|**Core Tools Version**|**Tests Status**|
-:-----|:-----|:-----|
-PowerShell language worker||
-Python language worker||
+**Component**|**Tests Status**|
+:-----|:-----|
+Node language worker | 
+Java language worker | 
+PowerShell language worker | 
+Python language worker | 

@@ -8,7 +8,7 @@
 Functions Host |dev|
 Node language worker |dev|
 Java language worker |dev|
-PowerShell language worker |dev|![badge](https://functionsintegclibuilds.blob.core.windows.net/pipelineresults/3/Azure.azure-functions-powershell-worker-psv7)
+PowerShell language worker |dev|
 Python language worker |dev|
 Functions Core Tools |v3.x|
 
